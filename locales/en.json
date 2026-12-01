@@ -1,0 +1,11 @@
+{
+  "在 Discord 上显示正在听的歌": "Show what you're listening to on Discord",
+  "成员列表里显示": "Show in the member list",
+  "歌名": "Song title",
+  "歌手": "Artist",
+  "暂停时也显示": "Show while paused",
+  "Discord 应用 ID（可选）": "Discord application ID (optional)",
+  "想显示成别的名字时，填你自己在 Discord 开发者后台创建的应用 ID": "To show a different name, enter the ID of an application you created in the Discord Developer Portal",
+  "已暂停": "Paused",
+  "打开歌曲": "Open song"
+}

@@ -1,0 +1,11 @@
+{
+  "在 Discord 上显示正在听的歌": "Afficher sur Discord ce que vous écoutez",
+  "成员列表里显示": "Afficher dans la liste des membres",
+  "歌名": "Titre",
+  "歌手": "Artiste",
+  "暂停时也显示": "Afficher aussi en pause",
+  "Discord 应用 ID（可选）": "ID d'application Discord (facultatif)",
+  "想显示成别的名字时，填你自己在 Discord 开发者后台创建的应用 ID": "Pour afficher un autre nom, saisissez l'ID d'une application créée dans le Discord Developer Portal",
+  "已暂停": "En pause",
+  "打开歌曲": "Ouvrir le titre"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "yesplaymusic.discord",
+  "name": "Discord",
+  "version": "0.1.0",
+  "author": "YesPlayMusic",
+  "repository": "https://github.com/qier222/ypm-plugin-discord",
+  "description": "在 Discord 上显示正在听的歌",
+  "minAppVersion": "3.1.0",
+  "main": "index.js",
+  "icon": "icon.png",
+  "permissions": {
+    "ipc": [
+      "discord-ipc-*",
+      "app/com.discordapp.Discord/discord-ipc-*",
+      "snap.discord/discord-ipc-*",
+      ".flatpak/dev.vencord.Vesktop/xdg-run/discord-ipc-*"
+    ]
+  },
+  "settings": [
+    {
+      "key": "statusDisplay",
+      "label": "成员列表里显示",
+      "type": "select",
+      "options": [
+        { "value": "", "label": "歌名" },
+        { "value": "artist", "label": "歌手" },
+        { "value": "app", "label": "YesPlayMusic" }
+      ]
+    },
+    { "key": "showPaused", "label": "暂停时也显示", "type": "boolean" },
+    {
+      "key": "appId",
+      "label": "Discord 应用 ID（可选）",
+      "help": "想显示成别的名字时，填你自己在 Discord 开发者后台创建的应用 ID",
+      "link": "https://discord.com/developers/applications"
+    }
+  ]
+}
